@@ -1,0 +1,9 @@
+Moderen Adam • Android kurulumu
+
+1. ZIP dosyasını Android telefonda Dosyalar uygulamasıyla aç ve içindeki dosyaları çıkar.
+2. Moderen Adam APK dosyasına dokun.
+3. Android kurulum izni isterse, APK'yı açtığın uygulama için “Bu kaynaktan izin ver” seçeneğini etkinleştir ve kuruluma dön.
+4. Kur düğmesine dokun. Kurulumdan sonra bu kaynak için verdiğin izni kapatabilirsin.
+
+Android 7.0 veya daha yeni bir sürüm gerekir. Android 7'de ayar “Bilinmeyen kaynaklar” adıyla görünebilir.
+v1.8.1 farklı bir imzalama anahtarı kullanır. v1.8.0 veya önceki sürüm yüklüyse önce eski uygulamayı kaldır, ardından bu APK dosyasını kur. Kaldırma işlemi uygulamanın yerel verilerini siler.
